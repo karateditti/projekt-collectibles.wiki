@@ -1,11 +1,10 @@
-# Dokumentation Projekt 6.Semester
 Dieses Wiki dient zur Dokumentation des Projekts im 6. Semester, zu dem Thema "_**Konzept zum Sammeln digitaler Güter mittels Blockchain-Technologie**_"
-## Autoren
+# Autoren
 * **Manuel Dittmar:** Projektmanagement
 * **Stephan Moesle:** ...
 * **Timo Zerrer:** ... 
 
-## Inhaltsverzeichnis
+# Inhaltsverzeichnis
 * Digitales Gut
   * Anforderungen
   * Fraktale
@@ -18,6 +17,6 @@ Dieses Wiki dient zur Dokumentation des Projekts im 6. Semester, zu dem Thema "_
 * Ideensammlung
 * Für die Lehre
 
-## Zusätzliche Informationen
+# Zusätzliche Informationen
 
 Zeitraum Projekt: 13.05.19 - 16.07.19
