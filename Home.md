@@ -7,7 +7,7 @@ Dieses Wiki dient zur Dokumentation des Projekts im 6. Semester, zu dem Thema "_
 # Inhaltsverzeichnis
 * Digitales Gut
   * Anforderungen
-  * Fraktale
+  * [Fraktale](https://github.com/karateditti/projekt-collectibles/wiki/Fraktale)
 * Architektur
   * Smart Contracts
   * Frontend
