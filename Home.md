@@ -1,14 +1,15 @@
 Dieses Wiki dient zur Dokumentation des Projekts im 6. Semester, zu dem Thema "_**Konzept zum Sammeln digitaler Güter mittels Blockchain-Technologie**_"
 # Autoren
-* **Manuel D.:** Projektmanagement
-* **Stephan M.:** ...
-* **Timo Z.:** ... 
+* **Manuel D.:** Projektmanagement & Architektur
+* **Stephan M.:** Backend-Lead
+* **Timo Z.:** Frontend-Lead
 
 # Inhaltsverzeichnis
 * Digitales Gut
   * Anforderungen
   * [Fraktale](https://github.com/karateditti/projekt-collectibles/wiki/Fraktale)
 * Architektur
+  * Kommunikation
   * Smart Contracts
   * Frontend
   * Wallet
