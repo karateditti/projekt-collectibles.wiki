@@ -10,7 +10,7 @@ Dieses Wiki dient zur Dokumentation des Projekts im 6. Semester, zu dem Thema "_
   * [Fraktale](https://github.com/karateditti/projekt-collectibles/wiki/Fraktale)
 * Architektur
   * Kommunikation
-  * Smart Contracts
+  * [Smart Contracts] (https://github.com/karateditti/projekt-collectibles/wiki/Smart-Contracts)
   * Frontend
   * Wallet
 * [Projektsetup (Readme)](https://github.com/karateditti/projekt-collectibles/blob/master/README.md)
