@@ -5,7 +5,7 @@ Dieses Wiki dient zur Dokumentation des Projekts im 6. Semester, zu dem Thema "_
 * **Timo Z.:** Frontend-Lead
 
 # Inhaltsverzeichnis
-* Digitales Gut
+* [Digitales Gut](https://github.com/karateditti/projekt-collectibles/wiki/Digitales-Gut)
   * Anforderungen
   * [Fraktale](https://github.com/karateditti/projekt-collectibles/wiki/Fraktale)
 * Architektur
