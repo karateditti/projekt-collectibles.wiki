@@ -2,6 +2,10 @@
 Library: https://github.com/OpenZeppelin/openzeppelin-solidity
 
 
+Tutorials: 
+Beschreibung der einzelnen ERC721 Funktionen: https://medium.com/blockchannel/walking-through-the-erc721-full-implementation-72ad72735f3c
+CryptoViper Tutorial: https://medium.com/openberry/erc721-vue-js-cryptokitties-like-dapp-in-under-10-minutes-5115efc9e0bb
+
 # Open Zeppelin, ERC721
 
 balanceOf( _owner ) — Returns the number of tokens in a specific _owner’s wallet.
