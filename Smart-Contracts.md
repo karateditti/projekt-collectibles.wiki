@@ -20,3 +20,9 @@ transfer( _to, _tokenId ) — Transfers token with _tokenId from sender’s 
 takeOwnership( _tokenId ) — Claims the ownership of a given token ID
 
 approve( _to, _tokenId ) — Approves another address to claim for the ownership of the given token ID
+
+# Hauptbefehle 
+
+`*projectlocation* truffle compile`
+`*projectlocation* truffle migrate`
+`*projectlocation* npm run dev`
