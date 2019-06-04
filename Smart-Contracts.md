@@ -24,5 +24,7 @@ approve( _to, _tokenId ) — Approves another address to claim for the owner
 # Hauptbefehle 
 
 `*projectlocation* truffle compile`
+
 `*projectlocation* truffle migrate`
+
 `*projectlocation* npm run dev`
