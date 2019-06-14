@@ -14,7 +14,7 @@ Dieses Wiki dient zur Dokumentation des Projekts im 6. Semester, zu dem Thema "_
   * Frontend
   * Wallet
 * [Projektsetup (Readme)](https://github.com/karateditti/projekt-collectibles/blob/master/README.md)
-* Testing
+* [Testing](https://github.com/karateditti/projekt-collectibles/wiki/Testing)
 * Ideensammlung
 * Für die Lehre
 
