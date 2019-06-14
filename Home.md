@@ -15,7 +15,7 @@ Dieses Wiki dient zur Dokumentation des Projekts im 6. Semester, zu dem Thema "_
   * Wallet
 * [Projektsetup (Readme)](https://github.com/karateditti/projekt-collectibles/blob/master/README.md)
 * [Testing](https://github.com/karateditti/projekt-collectibles/wiki/Testing)
-* Ideensammlung
+* [Ideensammlung](https://github.com/karateditti/projekt-collectibles/wiki/Ideensammlung)
 * Für die Lehre
 
 # Zusätzliche Informationen
