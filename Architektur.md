@@ -1,1 +1,1 @@
-Die Architektur gliedert sich in **Anwendungslogik**, **Datenhaltung **und **Kommunikation **auf. 
+Die Architektur gliedert sich in **Anwendungslogik**, **Datenhaltung** und **Kommunikation** auf. 
