@@ -11,7 +11,7 @@ Dieses Wiki dient zur Dokumentation des Projekts im 6. Semester, zu dem Thema "_
 * [Architektur](https://github.com/karateditti/projekt-collectibles/wiki/Architektur)
   * [Kommunikation](https://github.com/karateditti/projekt-collectibles/wiki/Kommunikation)
   * [Smart Contracts](https://github.com/karateditti/projekt-collectibles/wiki/Smart-Contracts)
-  * Frontend
+  * [Frontend](https://github.com/karateditti/projekt-collectibles/wiki/Frontend)
   * Wallet
 * [Projektsetup (Readme)](https://github.com/karateditti/projekt-collectibles/blob/master/README.md)
 * [Testing](https://github.com/karateditti/projekt-collectibles/wiki/Testing)
