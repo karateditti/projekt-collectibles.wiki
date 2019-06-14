@@ -6,10 +6,10 @@ Dieses Wiki dient zur Dokumentation des Projekts im 6. Semester, zu dem Thema "_
 
 # Inhaltsverzeichnis
 * [Digitales Gut](https://github.com/karateditti/projekt-collectibles/wiki/Digitales-Gut)
-  * Anforderungen
+  * [Anforderungen](https://github.com/karateditti/projekt-collectibles/wiki/Anforderungen)
   * [Fraktale](https://github.com/karateditti/projekt-collectibles/wiki/Fraktale)
 * [Architektur](https://github.com/karateditti/projekt-collectibles/wiki/Architektur)
-  * Kommunikation
+  * [Kommunikation](https://github.com/karateditti/projekt-collectibles/wiki/Kommunikation)
   * [Smart Contracts](https://github.com/karateditti/projekt-collectibles/wiki/Smart-Contracts)
   * Frontend
   * Wallet
