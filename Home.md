@@ -8,7 +8,7 @@ Dieses Wiki dient zur Dokumentation des Projekts im 6. Semester, zu dem Thema "_
 * [Digitales Gut](https://github.com/karateditti/projekt-collectibles/wiki/Digitales-Gut)
   * Anforderungen
   * [Fraktale](https://github.com/karateditti/projekt-collectibles/wiki/Fraktale)
-* Architektur
+* [Architektur](https://github.com/karateditti/projekt-collectibles/wiki/Architektur)
   * Kommunikation
   * [Smart Contracts](https://github.com/karateditti/projekt-collectibles/wiki/Smart-Contracts)
   * Frontend
