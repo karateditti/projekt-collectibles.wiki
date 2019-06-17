@@ -4,5 +4,5 @@ Das Backend besteht aus mehreren Smart Contracts und ist für die Datenverarbeit
 ## Backend Anforderungen 
 Ein großer Teil der Anforderungen fällt in den Bereich des Backends und wird hier genauer behandelt. 
 
-### Intiales generieren erster Fraktale
+### Initiales generieren erster Fraktale
 Die Methode `initialMint(uint amount)` in Eigentumsdefinition ist für das Erstellen der ersten Fraktale zuständig. 
