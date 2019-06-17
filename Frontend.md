@@ -8,7 +8,7 @@ Bestandteile sind:
 
 
 ## Frontend Anforderungen 
-Die hier behandelten Anforderungen wurden jeweils im Kapitel [Anforderungen ](https://github.com/karateditti/projekt-collectibles/wiki/Anforderungen/_edit#sammler) aufgestellt.
+Die hier behandelten Anforderungen wurden jeweils im Kapitel [Anforderungen ](https://github.com/karateditti/projekt-collectibles/wiki/Anforderungen#%C3%9Cbersicht-der-anforderungen) aufgestellt.
 
 ### Übersicht der Fraktale 
 ![Übersicht der Fraktale](https://github.com/karateditti/projekt-collectibles/blob/master/imgWiki/uebersichtFraktale.JPG)
