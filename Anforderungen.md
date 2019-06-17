@@ -23,6 +23,6 @@ Der Sammler stellt den klassischen Nutzer dar.
 | Nr. | Beschreibung Anforderung | Betroffene Rolle | Funktional/Nicht-Funktional| Front-/Backend
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 1.| Zu Beginn soll eine bestimmte Menge an Fraktalen initial generiert werden | Verwaltende Einheit | Funktional | N/[Y](https://github.com/karateditti/projekt-collectibles/wiki/Backend#intiales-generieren-erster-fraktale)
-2.| Der Sammler soll die eigenen Fraktale in einer Übersicht sehen können | Sammler | Funktional | [Y](https://github.com/karateditti/projekt-collectibles/wiki/Frontend/_edit#%C3%9Cbersicht-der-fraktale)/[Y](#)
+2.| Der Sammler soll die eigenen Fraktale in einer Übersicht sehen können | Sammler | Funktional | [Y](https://github.com/karateditti/projekt-collectibles/wiki/Frontend#%C3%9Cbersicht-der-fraktale)/[Y](#)
 3.| Der Sammler soll sehen können, ob wie selten ein bestimmtes Fraktal ist | Sammler | Funktional | [Y](#)/[Y](#)
 4.| Die Bedienoberfläche sollte intuitiv und übersichtlich gestaltet sein | Sammler | Nicht-Funktional | [Y](#)/N
