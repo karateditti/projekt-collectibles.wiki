@@ -5,3 +5,10 @@ Bestandteile sind:
 * Anzeige des Eigenen Profils (Keys, Nickname, etc.)
 * Interaktionsfeld zur Kombination von Fraktalen
 * .. 
+
+
+## Frontend Anforderungen 
+Die hier behandelten Anforderungen wurden jeweils im Kapitel [Anforderungen ](https://github.com/karateditti/projekt-collectibles/wiki/Anforderungen/_edit#sammler) aufgestellt.
+
+### Übersicht der Fraktale 
+![Übersicht der Fraktale](https://github.com/karateditti/projekt-collectibles/blob/master/imgWiki/uebersichtFraktale.JPG)
