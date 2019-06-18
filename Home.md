@@ -16,13 +16,15 @@ Dieses Wiki dient zur Dokumentation des Projekts im 6. Semester, zu dem Thema "_
     * Ganache
   * [Wallet](https://github.com/karateditti/projekt-collectibles/wiki/Wallet)
 * [Architektur](https://github.com/karateditti/projekt-collectibles/wiki/Architektur)
+  * Anwendungslogik
+  * Datenhaltung
   * [Kommunikation](https://github.com/karateditti/projekt-collectibles/wiki/Kommunikation)
 * [Anforderungen](https://github.com/karateditti/projekt-collectibles/wiki/Anforderungen)
   * [Frontend](https://github.com/karateditti/projekt-collectibles/wiki/Frontend)
   * [Backend](https://github.com/karateditti/projekt-collectibles/wiki/Backend)
 * [Testing](https://github.com/karateditti/projekt-collectibles/wiki/Testing)
-* [Bugs](https://github.com/karateditti/projekt-collectibles/wiki/Bugs)
 * [Ideensammlung](https://github.com/karateditti/projekt-collectibles/wiki/Ideensammlung)
+* [Bugs](https://github.com/karateditti/projekt-collectibles/wiki/Bugs)
 * Für die Lehre
 * Sonstige Quellen
 
