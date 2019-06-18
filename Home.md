@@ -10,7 +10,8 @@ Dieses Wiki dient zur Dokumentation des Projekts im 6. Semester, zu dem Thema "_
   * [Digitales Gut](https://github.com/karateditti/projekt-collectibles/wiki/Digitales-Gut)
   * [Fraktale](https://github.com/karateditti/projekt-collectibles/wiki/Fraktale)
   * [Smart Contracts](https://github.com/karateditti/projekt-collectibles/wiki/Smart-Contracts)
-  * [Truffle](https://github.com/karateditti/projekt-collectibles/wiki/Truffle)
+  * [Truffle Suite](https://github.com/karateditti/projekt-collectibles/wiki/Truffle)
+    * Truffle
     * Drizzle
     * Ganache
   * [Wallet](https://github.com/karateditti/projekt-collectibles/wiki/Wallet)
@@ -23,7 +24,7 @@ Dieses Wiki dient zur Dokumentation des Projekts im 6. Semester, zu dem Thema "_
 * [Bugs](https://github.com/karateditti/projekt-collectibles/wiki/Bugs)
 * [Ideensammlung](https://github.com/karateditti/projekt-collectibles/wiki/Ideensammlung)
 * Für die Lehre
-
+* Sonstige Quellen
 
 * [Projektsetup (Readme)](https://github.com/karateditti/projekt-collectibles/blob/master/README.md)
 # Zusätzliche Informationen
