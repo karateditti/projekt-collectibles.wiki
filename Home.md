@@ -5,20 +5,27 @@ Dieses Wiki dient zur Dokumentation des Projekts im 6. Semester, zu dem Thema "_
 * **Timo Z.:** Frontend-Lead
 
 # Inhaltsverzeichnis
-* [Digitales Gut](https://github.com/karateditti/projekt-collectibles/wiki/Digitales-Gut)
-  * [Anforderungen](https://github.com/karateditti/projekt-collectibles/wiki/Anforderungen)
+* [Einführung Projekt](https://github.com/karateditti/projekt-collectibles/wiki/Einführung)
+* [Grundlagen](https://github.com/karateditti/projekt-collectibles/wiki/Grundlagen)
+  * [Digitales Gut](https://github.com/karateditti/projekt-collectibles/wiki/Digitales-Gut)
   * [Fraktale](https://github.com/karateditti/projekt-collectibles/wiki/Fraktale)
+  * [Smart Contracts](https://github.com/karateditti/projekt-collectibles/wiki/Smart-Contracts)
+  * [Truffle](https://github.com/karateditti/projekt-collectibles/wiki/Truffle)
+    * Drizzle
+    * Ganache
+  * [Wallet](https://github.com/karateditti/projekt-collectibles/wiki/Wallet)
 * [Architektur](https://github.com/karateditti/projekt-collectibles/wiki/Architektur)
   * [Kommunikation](https://github.com/karateditti/projekt-collectibles/wiki/Kommunikation)
-  * [Smart Contracts](https://github.com/karateditti/projekt-collectibles/wiki/Smart-Contracts)
+* [Anforderungen](https://github.com/karateditti/projekt-collectibles/wiki/Anforderungen)
   * [Frontend](https://github.com/karateditti/projekt-collectibles/wiki/Frontend)
   * [Backend](https://github.com/karateditti/projekt-collectibles/wiki/Backend)
-  * Wallet
-* [Projektsetup (Readme)](https://github.com/karateditti/projekt-collectibles/blob/master/README.md)
 * [Testing](https://github.com/karateditti/projekt-collectibles/wiki/Testing)
+* [Bugs](https://github.com/karateditti/projekt-collectibles/wiki/Bugs)
 * [Ideensammlung](https://github.com/karateditti/projekt-collectibles/wiki/Ideensammlung)
 * Für die Lehre
 
+
+* [Projektsetup (Readme)](https://github.com/karateditti/projekt-collectibles/blob/master/README.md)
 # Zusätzliche Informationen
 
 Zeitraum Projekt: 13.05.19 - 16.07.19  
