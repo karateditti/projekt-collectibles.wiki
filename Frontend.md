@@ -12,3 +12,7 @@ Die hier behandelten Anforderungen wurden jeweils im Kapitel [Anforderungen ](ht
 
 ### Übersicht der Fraktale 
 ![Übersicht der Fraktale](https://github.com/karateditti/projekt-collectibles/blob/master/imgWiki/uebersichtFraktale.JPG)
+
+
+### Intuitive Bedienoberfläche 
+![Layout_Onepager](https://github.com/karateditti/projekt-collectibles/blob/master/imgWiki/Layout_Onepager.jpg)
