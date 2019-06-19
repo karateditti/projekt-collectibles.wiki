@@ -26,3 +26,8 @@ Der Sammler stellt den klassischen Nutzer dar.
 2.| Der Sammler soll die eigenen Fraktale in einer Übersicht sehen können | Sammler | Funktional | [Y](https://github.com/karateditti/projekt-collectibles/wiki/Frontend#%C3%9Cbersicht-der-fraktale)/[Y](#)
 3.| Der Sammler soll sehen können, ob wie selten ein bestimmtes Fraktal ist | Sammler | Funktional | [Y](#)/[Y](#)
 4.| Die Bedienoberfläche sollte intuitiv und übersichtlich gestaltet sein | Sammler | Nicht-Funktional | [Y](https://github.com/karateditti/projekt-collectibles/wiki/Frontend#intuitive-bedienoberfl%C3%A4che)/N
+5.|Nachträgliche Änderung der Gütermenge|Verwaltende Einheit|Funktional|N/[Y](#)|
+6.|Gütererzeugung soll zu regulierter Seltenheit führen|Verwaltende Einheit|Funktional|N/[Y](#)|
+7.|Als Sammler möchte ich das Gut verwenden können (Sammelwürdigkeit)|Sammler|Funktional|[Y](#)/[Y](#)|
+8.|Eigene Güter sollen zum Verkauf weitergegeben können |Sammler|Funktional|[Y](#)/[Y](#)|
+X.|Sample|Rolle|Funktional|[Y](#)/[Y](#)|
