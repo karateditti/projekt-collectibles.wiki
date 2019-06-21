@@ -22,12 +22,13 @@ Der Sammler stellt den klassischen Nutzer dar.
  
 | Nr. | Beschreibung Anforderung | Betroffene Rolle | Funktional/Nicht-Funktional| Front-/Backend
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-1.|Zu Beginn soll eine bestimmte Menge an Fraktalen initial generiert werden | Verwaltende Einheit | Funktional | N/[Y](https://github.com/karateditti/projekt-collectibles/wiki/Backend#intiales-generieren-erster-fraktale)
-2.|Der Sammler soll die eigenen Fraktale in einer Übersicht sehen können | Sammler | Funktional | [Y](https://github.com/karateditti/projekt-collectibles/wiki/Frontend#%C3%9Cbersicht-der-fraktale)/[Y](#)
-3.|Der Sammler soll sehen können, ob wie selten ein bestimmtes Fraktal ist | Sammler | Funktional | [Y](#)/[Y](#)
-4.|Die Bedienoberfläche sollte intuitiv und übersichtlich gestaltet sein | Sammler | Nicht-Funktional | [Y](https://github.com/karateditti/projekt-collectibles/wiki/Frontend#intuitive-bedienoberfl%C3%A4che)/N
+1.|Initiale Erstellung von Fraktalen | Verwaltende Einheit | Funktional | N/[Y](https://github.com/karateditti/projekt-collectibles/wiki/Backend#intiales-generieren-erster-fraktale)
+2.|Fraktale in einer Übersicht | Sammler | Funktional | [Y](https://github.com/karateditti/projekt-collectibles/wiki/Frontend#%C3%9Cbersicht-der-fraktale)/[Y](#)
+3.|Darstellung der Seltenheit eines bestimmten Fraktals| Sammler | Funktional | [Y](#)/[Y](#)
+4.|Intuitive Bedienoberfläche| Sammler | Nicht-Funktional | [Y](https://github.com/karateditti/projekt-collectibles/wiki/Frontend#intuitive-bedienoberfl%C3%A4che)/N
 5.|Nachträgliche Änderung der Gütermenge|Verwaltende Einheit|Funktional|N/[Y](#)|
 6.|Regulierter Seltenheit|Verwaltende Einheit|Funktional|N/[Y](#)|
 7.|Verwendung/Betrachtung des Fraktals|Sammler|Funktional|[Y](#)/[Y](#)|
-8.|Fraktale zum Tausch anbieten |Sammler|Funktional|[Y](#)/[Y](#)|
+8.|Fraktale zum Tausch anbieten|Sammler|Funktional|[Y](#)/[Y](#)|
+9.|Ursprüngliche Zuweisung von einem Set von Fraktalen|Sammler|Funktional|[Y](#)/[Y](#)|
 X.|Sample|Rolle|Funktional|[Y](#)/[Y](#)|
