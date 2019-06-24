@@ -1,6 +1,7 @@
 # Besonderheiten Solidity
 ## Versionen
-## Datentypen
+## Datentypen und -strukturen
 ### Integer
+## Arrays
 ## Error-Handling
 ### Require
