@@ -38,4 +38,7 @@ Um für das Frontend die unterschiedlichen Fraktale bereitzustellen bedarf es ei
 ### Seltenheit von Fraktalen
 
 
-###  
+###  Kombination von Fraktalen
+
+###  Sicherung von Smart-Contract Methoden
+Bestimmte Methoden müssen im Zugang reguliert werden, um somit Sicherheitsrisiken zu vermeiden (bspw. sodass Gütermenge nicht manipuliert wird.) 
