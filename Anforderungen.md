@@ -27,11 +27,11 @@ Der Sammler stellt den klassischen Nutzer dar.
 3.|Darstellung der Seltenheit eines bestimmten Fraktals| Sammler | Funktional | [Y](#)/[Y](https://github.com/karateditti/projekt-collectibles/wiki/Backend#seltenheit-von-fraktalen)
 4.|Intuitive Bedienoberfläche| Sammler | Nicht-Funktional | [Y](https://github.com/karateditti/projekt-collectibles/wiki/Frontend#intuitive-bedienoberfl%C3%A4che)/N
 5.|Nachträgliche Änderung der Gütermenge|Verwaltende Einheit|Funktional|N/[Y](https://github.com/karateditti/projekt-collectibles/wiki/Backend#generierung-von-fraktale)|
-6.|Regulierter Seltenheit|Verwaltende Einheit|Funktional|N/[Y](#)|
+6.|Regulierter Seltenheit|Verwaltende Einheit|Funktional|N/[Y](https://github.com/karateditti/projekt-collectibles/wiki/Backend#seltenheit-von-fraktalen)|
 7.|Verwendung/Betrachtung des Fraktals|Sammler|Funktional|[Y](https://github.com/karateditti/projekt-collectibles/wiki/Frontend/%C3%9Cbersicht-der-fraktale)/[Y](https://github.com/karateditti/projekt-collectibles/wiki/Backend/r%C3%BCckgabe-von-bestimmten-fraktalen)|
-8.|Fraktale zum Tausch anbieten|Sammler|Funktional|[Y](#)/[Y](#)|
-8.|Fraktale kombinieren|Sammler|Funktional|[Y](#)/[Y](#)|
-9.|Ursprüngliche Zuweisung von einem Set von Fraktalen|Sammler|Funktional|[Y](https://github.com/karateditti/projekt-collectibles/wiki/Frontend#erstes-erhalten-von-fraktalen)/[Y](https://github.com/karateditti/projekt-collectibles/wiki/Backend#generierung-von-fraktale)|
-10.|Darstellung von Fraktal-Eigenschaften|Sammler|Funktional|[Y](https://github.com/karateditti/projekt-collectibles/wiki/Frontend#eigenschaften-eines-fraktals)/N|
-11.|Sicherung von Smart-Contract Methoden|Verwaltende Einheit|Funktional|N/[Y](#)|
+8.|Fraktale zum Tausch anbieten|Sammler|Funktional|[Y](https://github.com/karateditti/projekt-collectibles/wiki/Frontend#tauschen-von-fraktalen)/[Y](https://github.com/karateditti/projekt-collectibles/wiki/Backend#tausch-von-fraktalen)|
+9.|Fraktale kombinieren|Sammler|Funktional|[Y](https://github.com/karateditti/projekt-collectibles/wiki/Frontend#kombination-von-fraktalen)/[Y](https://github.com/karateditti/projekt-collectibles/wiki/Backend#kombination-von-fraktalen)|
+10.|Ursprüngliche Zuweisung von einem Set von Fraktalen|Sammler|Funktional|[Y](https://github.com/karateditti/projekt-collectibles/wiki/Frontend#erstes-erhalten-von-fraktalen)/[Y](https://github.com/karateditti/projekt-collectibles/wiki/Backend#generierung-von-fraktale)|
+11.|Darstellung von Fraktal-Eigenschaften|Sammler|Funktional|[Y](https://github.com/karateditti/projekt-collectibles/wiki/Frontend#eigenschaften-eines-fraktals)/N|
+12.|Sicherung von Smart-Contract Methoden|Verwaltende Einheit|Funktional|N/[Y](https://github.com/karateditti/projekt-collectibles/wiki/Backend#sicherung-von-smart-contract-methoden)|
 X.|Sample|Rolle|Funktional|[Y](#)/[Y](#)|
