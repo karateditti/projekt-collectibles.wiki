@@ -27,9 +27,9 @@ Dieses Wiki dient zur Dokumentation des Projekts im 6. Semester, zu dem Thema "_
 * [Bugs](https://github.com/karateditti/projekt-collectibles/wiki/Bugs)
 * [Sonstige Quellen](https://github.com/karateditti/projekt-collectibles/wiki/sonstige-quellen)
 
-* [Projektsetups](https://github.com/karateditti/projekt-collectibles/blob/master/Projektsetups)
-  * [Projektsetup (Testumgebung/VM)](https://github.com/karateditti/projekt-collectibles/blob/master/Testumgebung)
-  * [Projektsetup (Readme)](https://github.com/karateditti/projekt-collectibles/blob/master/README)
+* [Projektsetups](https://github.com/karateditti/projekt-collectibles/wiki/Projektsetups)
+  * [Projektsetup (Testumgebung/VM)](https://github.com/karateditti/projekt-collectibles/wiki/Testumgebung)
+  * [Projektsetup (Readme)](https://github.com/karateditti/projekt-collectibles/blob/master/README.md)
 # Zusätzliche Informationen
 
 Zeitraum Projekt: 13.05.19 - 16.07.19  
