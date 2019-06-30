@@ -9,7 +9,7 @@ Die hier behandelten Anforderungen wurden jeweils im Kapitel [Anforderungen ](ht
 In der Übersicht können die eigenen Fraktale schnell überblickt werden. Das Auswählen eines Fraktals lässt die Vergrößerung und genauere (oder auch animiert) Betrachtung zu. 
 
 
-In FractalsOfUser.js werden die im Backend definierten [Methoden](https://github.com/karateditti/projekt-collectibles/wiki/Backend#r%C3%BCckgabe-von-bestimmten-fraktalen) ('getFraktaleFromUser(address add)' und 'getFraktalFromId(uint id)') mit den entsprechenden Parametern aufgeruften und die zurückgegebenen Fraktale angezeigt.
+In FractalsOfUser.js werden die im Backend definierten [Methoden](https://github.com/karateditti/projekt-collectibles/wiki/Backend#r%C3%BCckgabe-von-bestimmten-fraktalen) ('getFraktaleFromUser(address add)' und 'getFraktalFromId(uint id)') mit den entsprechenden Parametern aufgerufen und die zurückgegebenen Fraktale angezeigt.
 
 ![Übersicht der Fraktale](https://github.com/karateditti/projekt-collectibles/blob/master/imgWiki/uebersichtFraktale.JPG)
 
