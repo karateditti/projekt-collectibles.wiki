@@ -32,11 +32,11 @@ Findet in der entgegengesetzten Reihenfolge der Referenzieren statt (siehe [Stru
 
 Im Anschluss wird durch `push` das Fraktal an den bestehenden Array angehängt (Rückgabewert ist die neue Länge)
 
-Danach ('mint') wird die Token ID dem Owner zugewiesen und übergeben.
+Danach ('mint') wird die Token ID dem Besitzer zugewiesen und übergeben.
 
 ### Rückgabe von bestimmten Fraktalen 
 Um für das Frontend die unterschiedlichen Fraktale bereitzustellen bedarf es einer Möglichkeit um diese Fraktale und deren Parameter übergeben zu können.
-'getFraktaleFromUser(address add)' (Eigentumsdefinition) gibt einen Array zurück, welcher alle Frakal-IDs zurückgibt, die einem bestimmten Nutzer zugewießen werden können.
+`getFraktaleFromUser(address add)`(Eigentumsdefinition)  gibt einen Array zurück, welcher alle Frakal-IDs zurückgibt, die einem bestimmten Nutzer zugewiesen werden können.
 `getFraktalFromId(uint id)` der Klasse [Erscheinungsform](https://github.com/karateditti/projekt-collectibles/wiki/Architektur) gibt bei Übergabe der entsprechenden ID das entsprechende Fraktal in Form eines Integer Arrays zurück. 
 
  
@@ -48,4 +48,4 @@ Die Seltenheit von Fraktalen ist durch 'uint raritaet;' in der Struktur des Frak
 ### Tausch von Fraktalen
 
 ###  Sicherung von Smart-Contract Methoden
-Bestimmte Methoden müssen im Zugang reguliert werden, um somit Sicherheitsrisiken zu vermeiden (bspw. sodass Gütermenge nicht manipuliert wird.) 
+Bestimmte Methoden müssen im Zugang reguliert werden, um somit Sicherheitsrisiken zu vermeiden (bspw. sodass Gütermenge nicht manipuliert wird.)
