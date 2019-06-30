@@ -11,13 +11,13 @@ Dieses Wiki dient zur Dokumentation des Projekts im 6. Semester, zu dem Thema "_
   * [Fraktale](https://github.com/karateditti/projekt-collectibles/wiki/Fraktale)
   * [Smart Contracts](https://github.com/karateditti/projekt-collectibles/wiki/Smart-Contracts)
   * [Truffle Suite](https://github.com/karateditti/projekt-collectibles/wiki/Truffle)
-    * Truffle
-    * Drizzle
-    * Ganache
+    * [Truffle](https://github.com/karateditti/projekt-collectibles/wiki/Truffle)
+    * [Drizzle](https://github.com/karateditti/projekt-collectibles/wiki/Drizzle)
+    * [Ganache](https://github.com/karateditti/projekt-collectibles/wiki/Ganache)
   * [Wallet](https://github.com/karateditti/projekt-collectibles/wiki/Wallet)
 * [Architektur](https://github.com/karateditti/projekt-collectibles/wiki/Architektur)
-  * Anwendungslogik
-  * Datenhaltung
+  * [Anwendungslogik](https://github.com/karateditti/projekt-collectibles/wiki/Anwendungslogik)
+  * [Datenhaltung](https://github.com/karateditti/projekt-collectibles/wiki/Datenhaltung)
   * [Kommunikation](https://github.com/karateditti/projekt-collectibles/wiki/Kommunikation)
 * [Anforderungen](https://github.com/karateditti/projekt-collectibles/wiki/Anforderungen)
   * [Frontend](https://github.com/karateditti/projekt-collectibles/wiki/Frontend)
@@ -25,10 +25,11 @@ Dieses Wiki dient zur Dokumentation des Projekts im 6. Semester, zu dem Thema "_
 * [Testing](https://github.com/karateditti/projekt-collectibles/wiki/Testing)
 * [Ideensammlung](https://github.com/karateditti/projekt-collectibles/wiki/Ideensammlung)
 * [Bugs](https://github.com/karateditti/projekt-collectibles/wiki/Bugs)
-* Für die Lehre
-* Sonstige Quellen
+* [Sonstige Quellen](https://github.com/karateditti/projekt-collectibles/wiki/sonstige-quellen.md)
 
-* [Projektsetup (Readme)](https://github.com/karateditti/projekt-collectibles/blob/master/README.md)
+* [Projektsetups](https://github.com/karateditti/projekt-collectibles/blob/master/Projektsetups.md)
+  * [Projektsetup (Testumgebung/VM)](https://github.com/karateditti/projekt-collectibles/blob/master/Testumgebung.md)
+  * [Projektsetup (Readme)](https://github.com/karateditti/projekt-collectibles/blob/master/README.md)
 # Zusätzliche Informationen
 
 Zeitraum Projekt: 13.05.19 - 16.07.19  
