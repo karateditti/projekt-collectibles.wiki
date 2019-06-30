@@ -1,0 +1,1 @@
+Erklärung der VM Aufsetzung. https://www.virtualbox.org/
