@@ -1,7 +1,7 @@
 ### Testcases
 
-* erstes Besuchen der Dapp und Fraktalinteraktion (Metamask, Ganache) 
-* Freistellung/Weitergabe von Fraktalen
-* Zukauf von Fraktalen
-* Kombination und Erstellung von Fraktalen
+* erstes Besuchen der Website und erste Transaktionen (Initiale Güterausschüttung) (Metamask, Ganache) 
+* Betrachten von Fraktalen
+* Kombination von Fraktalen
+* Tausch von Fraktalen
 
