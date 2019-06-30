@@ -24,7 +24,7 @@ Der Sammler stellt den klassischen Nutzer dar.
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 1.|Initiale Erstellung von Fraktalen | Verwaltende Einheit | Funktional | N/[Y](https://github.com/karateditti/projekt-collectibles/wiki/Backend#GenerierungvonFraktale)
 2.|Fraktale in einer Übersicht | Sammler | Funktional | [Y](https://github.com/karateditti/projekt-collectibles/wiki/Frontend#%C3%9Cbersicht-der-fraktale)/[Y](https://github.com/karateditti/projekt-collectibles/wiki/Backend#r%C3%BCckgabe-von-bestimmten-fraktalen)
-3.|Darstellung der Seltenheit eines bestimmten Fraktals| Sammler | Funktional | [Y](#)/[Y](https://github.com/karateditti/projekt-collectibles/wiki/Backend#seltenheit-von-fraktalen)
+3.|Darstellung der Seltenheit eines bestimmten Fraktals| Sammler | Funktional | [Y](https://github.com/karateditti/projekt-collectibles/wiki/Frontend#seltenheit)/[Y](https://github.com/karateditti/projekt-collectibles/wiki/Backend#seltenheit-von-fraktalen)
 4.|Intuitive Bedienoberfläche| Sammler | Nicht-Funktional | [Y](https://github.com/karateditti/projekt-collectibles/wiki/Frontend#intuitive-bedienoberfl%C3%A4che)/N
 5.|Nachträgliche Änderung der Gütermenge|Verwaltende Einheit|Funktional|N/[Y](https://github.com/karateditti/projekt-collectibles/wiki/Backend#generierung-von-fraktale)|
 6.|Regulierter Seltenheit|Verwaltende Einheit|Funktional|N/[Y](https://github.com/karateditti/projekt-collectibles/wiki/Backend#seltenheit-von-fraktalen)|
