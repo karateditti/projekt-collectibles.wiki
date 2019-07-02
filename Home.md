@@ -15,6 +15,7 @@ Dieses Wiki dient zur Dokumentation des Projekts im 6. Semester, zu dem Thema "_
     * [Drizzle](https://github.com/karateditti/projekt-collectibles/wiki/Drizzle)
     * [Ganache](https://github.com/karateditti/projekt-collectibles/wiki/Ganache)
   * [Wallet](https://github.com/karateditti/projekt-collectibles/wiki/Wallet)
+  * [React Native](https://github.com/karateditti/projekt-collectibles/wiki/React-Native)
 * [Architektur](https://github.com/karateditti/projekt-collectibles/wiki/Architektur)
   * [Anwendungslogik](https://github.com/karateditti/projekt-collectibles/wiki/Anwendungslogik)
   * [Datenhaltung](https://github.com/karateditti/projekt-collectibles/wiki/Datenhaltung)
@@ -24,7 +25,7 @@ Dieses Wiki dient zur Dokumentation des Projekts im 6. Semester, zu dem Thema "_
   * [Backend](https://github.com/karateditti/projekt-collectibles/wiki/Backend)
 * [Testing](https://github.com/karateditti/projekt-collectibles/wiki/Testing)
 * [Ideensammlung](https://github.com/karateditti/projekt-collectibles/wiki/Ideensammlung)
-* [Bugs](https://github.com/karateditti/projekt-collectibles/wiki/Bugs)
+* [Bugs/Problemstellungen](https://github.com/karateditti/projekt-collectibles/wiki/Bugs)
 * [Sonstige Quellen](https://github.com/karateditti/projekt-collectibles/wiki/sonstige-quellen)
 
 * [Projektsetups](https://github.com/karateditti/projekt-collectibles/wiki/Projektsetups)
