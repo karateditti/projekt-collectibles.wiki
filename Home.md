@@ -9,16 +9,16 @@ Dieses Wiki dient zur Dokumentation des Projekts im 6. Semester, zu dem Thema "_
 * [Grundlagen](https://github.com/karateditti/projekt-collectibles/wiki/Grundlagen)
   * [Digitales Gut](https://github.com/karateditti/projekt-collectibles/wiki/Digitales-Gut)
   * [Fraktale](https://github.com/karateditti/projekt-collectibles/wiki/Fraktale)
-  * [Smart Contracts](https://github.com/karateditti/projekt-collectibles/wiki/Smart-Contracts)
   * [Truffle Suite](https://github.com/karateditti/projekt-collectibles/wiki/Truffle-Suite)
     * [Truffle](https://github.com/karateditti/projekt-collectibles/wiki/Truffle)
     * [Drizzle](https://github.com/karateditti/projekt-collectibles/wiki/Drizzle)
     * [Ganache](https://github.com/karateditti/projekt-collectibles/wiki/Ganache)
-  * [Wallet](https://github.com/karateditti/projekt-collectibles/wiki/Wallet)
   * [React](https://github.com/karateditti/projekt-collectibles/wiki/React-Native)
+  * [Wallet](https://github.com/karateditti/projekt-collectibles/wiki/Wallet)
 * [Architektur](https://github.com/karateditti/projekt-collectibles/wiki/Architektur)
   * [Anwendungslogik](https://github.com/karateditti/projekt-collectibles/wiki/Anwendungslogik)
-  * [Datenhaltung](https://github.com/karateditti/projekt-collectibles/wiki/Datenhaltung)
+    * [Backend](https://github.com/karateditti/projekt-collectibles/wiki/Anwendungslogik/Backend)
+    * [Frontend](https://github.com/karateditti/projekt-collectibles/wiki/Anwendungslogik/Backend)
   * [Kommunikation](https://github.com/karateditti/projekt-collectibles/wiki/Kommunikation)
 * [Eigenschaften](https://github.com/karateditti/projekt-collectibles/wiki/Anforderungen)
   * [Frontend](https://github.com/karateditti/projekt-collectibles/wiki/Frontend)
@@ -33,5 +33,9 @@ Dieses Wiki dient zur Dokumentation des Projekts im 6. Semester, zu dem Thema "_
   * [Projektsetup (Readme)](https://github.com/karateditti/projekt-collectibles/blob/master/README.md)
 # Zusätzliche Informationen
 
+
+
 Zeitraum Projekt: 13.05.19 - 16.07.19  
 Trello: https://trello.com/b/s8NCglqJ/projekt
+
+Alte 
