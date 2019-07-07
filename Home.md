@@ -1,7 +1,7 @@
 Dieses Wiki dient zur Dokumentation des Projekts im 6. Semester, zu dem Thema "_**Konzept zum Sammeln digitaler Güter mittels Blockchain-Technologie**_"
 # Autoren
-* **Manuel D.:** Projektmanagement & Architektur
-* **Stephan M.:** Backend-Lead
+* **Manuel D.:** Backend-Lead & Projektmanagement
+* **Stephan M.:** Dokumentation
 * **Timo Z.:** Frontend-Lead
 
 # Inhaltsverzeichnis
