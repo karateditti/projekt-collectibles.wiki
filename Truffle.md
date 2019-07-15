@@ -4,7 +4,7 @@
 
 Gerade das Testen von Smart Contracts ist eine zentrale Eigenschaft einer Entwicklungsumgebung. Durch in JavaScript oder Solidity geschriebene Testdateien können dazu genutzt werden automatisiert Testfälle zu definieren und so das entwickeln erleichtern.
 
-Durch eine der umfänglichsten Dokumentationen für Smart Contracts und weniger anderer Alternativen wurde für dieses Projekt Truffle gewählt. 
+Durch eine der umfänglichsten Dokumentationen für Smart Contracts und weniger Alternativen wurde für dieses Projekt Truffle gewählt. 
 
 
 
