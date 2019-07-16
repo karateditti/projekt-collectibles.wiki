@@ -9,5 +9,5 @@ Durch eine der umfänglichsten Dokumentationen für Smart Contracts und weniger 
 
 
 <p align="right">
-<a href="https://github.com/karateditti/projekt-collectibles/wiki/Drizzle">Nächste Seite</a>
+<a href="https://github.com/karateditti/projekt-collectibles/wiki/Ganache">Nächste Seite</a>
 </p>
