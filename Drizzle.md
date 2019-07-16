@@ -10,7 +10,7 @@ Notwendig für Drizzle ist es Node.js zu installieren und ein funktionierendes E
 
 
 Drizzle verfolgt einen modularen Aufbau und bietet daher die Möglichkeit von Erweiterungen. 
-Drizzle ermöglicht es, die auf der Blockchain gespeicherten Informationen synchron mit dem Status der Dapp zu halten. Damit wird die Oberfläche aktuell gehalten und 
+Drizzle ermöglicht es, die auf der Blockchain gespeicherten Informationen synchron mit dem Status der Dapp zu halten.  Damit wird die Oberfläche aktuell gehalten und eine bessere Userexperience geschaffen. 
 
 Drizzle kann in Kombination mit [React](https://reactjs.org/) (JavaScript Bibliothek für Front-End Entwicklung) genutzt werden. 
 [React](https://reactjs.org/) bildet ein JavaScript Verzeichnis, mit welchem Userinterfaces erstellt werden können. Dabei werden, basierend auf den vorherigen Code-Zustand, veränderte Komponenten übertragen (render).  
