@@ -22,6 +22,8 @@ Dieses Wiki dient zur Dokumentation des Projekts im 6. Semester, zu dem Thema "_
 * [Eigenschaften](https://github.com/karateditti/projekt-collectibles/wiki/Anforderungen)
   * [Frontend](https://github.com/karateditti/projekt-collectibles/wiki/Frontend)
   * [Backend](https://github.com/karateditti/projekt-collectibles/wiki/Backend)
+    * [Rarität](https://github.com/karateditti/projekt-collectibles/wiki/Rarität)
+    * [Kombination](https://github.com/karateditti/projekt-collectibles/wiki/Kombination)
 * [Testing](https://github.com/karateditti/projekt-collectibles/wiki/Testing)
 * [Ideensammlung](https://github.com/karateditti/projekt-collectibles/wiki/Ideensammlung)
 * [Bugs/Problemstellungen](https://github.com/karateditti/projekt-collectibles/wiki/Bugs)
