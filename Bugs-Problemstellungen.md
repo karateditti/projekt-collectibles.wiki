@@ -8,7 +8,7 @@ Für eine manipulationsgeschütze Visualisierung könnten beim Abruf der Paramet
 
 ### HTML Canvas Element
 
-HTML5 bietet mit dem [Canvas-Element](https://www.w3schools.com/html/html5_canvas.asp) die Möglichkeit, mittels JavaScript innerhalb von Webseiten Grafiken zu zeichnen. Dieses Element wird im Projekt genutzt, um Fraktale auf Basis der Parameter ([Parameter der Fraktale](https://github.com/karateditti/projekt-collectibles/wiki/Digitales-Gut) zu visualisieren. Während der Entwicklung wurden Einschränkungen dieser Form der Visualisierung festgestellt:
+HTML5 bietet mit dem [Canvas-Element](https://www.w3schools.com/html/html5_canvas.asp) die Möglichkeit, mittels JavaScript innerhalb von Webseiten Grafiken zu zeichnen. Dieses Element wird im Projekt genutzt, um Fraktale auf Basis der Parameter ([Parameter der Fraktale](https://github.com/karateditti/projekt-collectibles/wiki/Digitales-Gut)) zu visualisieren. Während der Entwicklung wurden Einschränkungen dieser Form der Visualisierung festgestellt:
 
 * Die umgesetzte Implementierung ist rechenintensiv, wodurch die Ladezeit der Website proportional zur Anzahl der dargestellten Fraktale ansteigt. Hiervon betroffen sind insbesondere leistungsschwächere Endgeräte wie Smartphones.
 
