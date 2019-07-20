@@ -1,17 +1,18 @@
-In diesem Kapitel werden noch zu bearbetende Probleme oder mögliche Risiken aufgeführt. 
+In diesem Kapitel werden noch zu bearbeitende Probleme oder mögliche Risiken aufgeführt. 
 
 
-### Synchronisationsproblem
-Im Frontend werden Fraktale und deren Eigenschaften mittels Abruf einzelner Funktionen (Smart Contract) ermittelt und anschließend gezeichnet. Parameter, welche beim Abruf übergeben werden beschreiben hierbei Eigenschaften wie bspw. die Farbe oder Form eines Fraktals. Da diese im Frontend als Klartext verarbeitet (Off-Chain) werden besteht die Möglichkeit einzelne Werte zu manipulieren und somit die Erscheinungsform eines bestimmten Fraktals zu verändern. Das ermöglicht unteranderem, dass Fraktale (identifizierbar durch ID), die anderen Nutzern zugeschrieben werden, optisch replizierbar sind. Nichts desto trotz ist die Besitzzuordnung der Fraktale klar festgelegt und wird nur über die definierten Methoden der Smart Contracts editiert. D.h. die Manipulation des Frontend würde keine Auswirkungen auf die tatsächlichen Güter (und ihre Besitzzuordnung) haben.
+### "Synchronisationsproblem"
+Im Frontend werden Fraktale und deren Eigenschaften mittels Abruf einzelner Funktionen (Smart Contract) ermittelt und anschließend gezeichnet. Parameter, welche beim Abruf übergeben werden beschreiben hierbei Eigenschaften wie beispielsweise die Farbe oder Form eines Fraktals. Da diese im Frontend als Klartext verarbeitet (Off-Chain) werden besteht die Möglichkeit einzelne Werte zu manipulieren und somit die Erscheinungsform eines bestimmten Fraktals zu verändern. Das ermöglicht unter anderem, dass Fraktale (identifizierbar durch ID), die anderen Nutzern zugeschrieben werden, optisch replizierbar sind. Da die Visualisierung der Fraktale durch den Client (Off-Chain) stattfindet, kann eine Manipulation in diesem Kontext nicht ausgeschlossen werden. Die Besitzzuordnung sowie Eigenschaften der Fraktale im Smart Contract sind davon nicht betroffen und manipulationsgeschützt.
 
-Für eine robustere Visualisierung könnte beim Abruf der Parameter, diese in verschlüsselter Form übergeben werden. Ziel müsste hierbei sein, dass zu keinem Zeitpunkt die Parameter für das Zeichnen eines Fraktals offen liegen (Klartext) und manipuliert werden können. 
+Für eine manipulationsgeschütze Visualisierung könnten beim Abruf der Parameter diese in verschlüsselter Form übergeben werden. Ziel müsste hierbei sein, dass zu keinem Zeitpunkt die Parameter für das Zeichnen eines Fraktals offen liegen (Klartext) und manipuliert werden können. 
 
 ### HTML Canvas Element
 
-HTML5 bietet mit Canvas die Möglichkeit auf Webseiten Grafiken zeichnen zu lassen. Dieses Element wird im Projekt genutzt, um die Fraktale anzeigen zu lassen. Beim Testen der Oberfläche konnte jedoch festgestellt werden, dass durch das Canvas Element zwei Problemstellungen entstehen:
-1.	Trotz identischer Fraktale (Eigenschaften wie Winkel, Farbe etc.) werden diese (durch Canvas-Element) unterschiedlich dargestellt. Aufgrund der Einzigartigkeit, welche durch alle ID etc. gegeben ist, sollte das nicht der Fall sein. Der Nutzer entscheidet durch die Erscheinung eines Fraktals ob er dieses kombiniert (frei gibt etc.) und sollte daher das Fraktal konstant richtig angezeigt bekommen. 
+HTML5 bietet mit dem [Canvas-Element](https://www.w3schools.com/html/html5_canvas.asp) die Möglichkeit, mittels JavaScript innerhalb von Webseiten Grafiken zu zeichnen. Dieses Element wird im Projekt genutzt, um Fraktale auf Basis der Parameter ([Parameter der Fraktale](https://github.com/karateditti/projekt-collectibles/wiki/Digitales-Gut) zu visualisieren. Während der Entwicklung wurden Einschränkungen dieser Form der Visualisierung festgestellt:
 
-2.	Die Geschwindigkeit/Performance des Canvas ist bei vielen und besonders bei aufwendigen Fraktalen zu niedrig um diese auf der Oberfläche schnell genug zeichnen zu können. Gerade die Tiefe hat sich als kritischer Faktor, für die Überlastung des Canvas herausgestellt.
- 
+* Die umgesetzte Implementierung ist rechenintensiv, wodurch die Ladezeit der Website proportional zur Anzahl der dargestellten Fraktale ansteigt. Hiervon betroffen sind insbesondere leistungsschwächere Endgeräte wie Smartphones.
+
+* Ein identisches Fraktal (Eigenschaften wie Winkel, Farbe etc.) wird im Canvas Element teilweise unterschiedlich dargestellt. Dies tritt verstärkt auf, sofern viele gleichzeitig dargestellt werden oder die Fraktale eine hohe Anzahl Iterationen aufweisen. Die Parameterkonfiguration eines Fraktals sollte entsprechend zu einer stabilen Visualisierung führen, die unabhängig von externen Faktoren ist.
+
 Eine mögliche Lösung ist im Kapitel [Ideensammlung ](https://github.com/karateditti/projekt-collectibles/wiki/Ideensammlung#caching-von-gerenderten-fraktalen) festgehalten. 
 
