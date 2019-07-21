@@ -26,7 +26,7 @@ Dieses Wiki dient zur Dokumentation des Projekts im 6. Semester, zu dem Thema "_
     * [Kombination](https://github.com/karateditti/projekt-collectibles/wiki/Kombination)
 * [Testing](https://github.com/karateditti/projekt-collectibles/wiki/Testing)
 * [Ideensammlung](https://github.com/karateditti/projekt-collectibles/wiki/Ideensammlung)
-* [Bugs/Problemstellungen](https://github.com/karateditti/projekt-collectibles/wiki/Bugs)
+* [Bugs/Problemstellungen](https://github.com/karateditti/projekt-collectibles/wiki/Bugs-Problemstellungen)
 * [Sonstige Quellen](https://github.com/karateditti/projekt-collectibles/wiki/sonstige-quellen)
 
 * [Projektsetups](https://github.com/karateditti/projekt-collectibles/wiki/Projektsetups)
