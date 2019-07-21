@@ -21,12 +21,12 @@ o	Zugangsbeschränkung: Beschränkung von Funktionalitäten auf ausgewählte Acc
 Das [Frontend](https://github.com/karateditti/projekt-collectibles/wiki/Anwendungslogik-Frontend) wird in einem anderen Kapitel genauer behandelt.
 
 
-### Metamask 
-[Metamask](https://metamask.io/) wird in diesem Projekt einerseits als **Bridge** und andererseits als **Wallet** verwendet.
+### MetaMask 
+[MetaMask](https://metamask.io/) wird in diesem Projekt einerseits als **Bridge** und andererseits als **Wallet** verwendet.
 
-Als **Bridge** erlaub Metamask, Dapps in herkömmlichen Browsern zu nutzen ohne, dass eine "full node" betrieben werden muss. 
+Als **Bridge** erlaub MetaMask, Dapps in herkömmlichen Browsern zu nutzen ohne, dass eine "full node" betrieben werden muss. 
 
-Als **Wallet** (in Programmform) hat Metamask die Aufgabe (public und/oder private) Keys zu verwalten. Zusätzlich dient Metamask zur Signierung (Bestätigung) einzelner Transaktionen.
+Als **Wallet** (in Programmform) hat MetaMask die Aufgabe (public und/oder private) Keys zu verwalten. Zusätzlich dient MetaMask zur Signierung (Bestätigung) einzelner Transaktionen.
 Das Tatsächliche Guthaben eines Keys wird nicht auf der Wallet gespeichert sonder ergibt sich dur die auf der Blockchain abgespeicherten Transaktionen.  
 
 <p align="right">
