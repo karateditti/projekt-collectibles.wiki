@@ -16,3 +16,10 @@ HTML5 bietet mit dem [Canvas-Element](https://www.w3schools.com/html/html5_canva
 
 Eine mögliche Lösung ist im Kapitel [Ideensammlung ](https://github.com/karateditti/projekt-collectibles/wiki/Ideensammlung#caching-von-gerenderten-fraktalen) festgehalten. 
 
+
+### Zufallszahl: Parsen oder mehrfache API-Aufrufe
+Wie im Kapitel [Zufallszahl](https://github.com/karateditti/projekt-collectibles/wiki/Zufallszahl) beschrieben, ist die Nutzung der API von Random.org mit zwei Herausforderungen verbunden: 
+1.	Einzelne API-Aufrufe, mit JSON Rückgabewerte benötigt eine Aufwendige bearbeitung (Parse) um ein verwendbaren Datentyp zu erhalten. Dieses Parsen führt zu vielen Operationen, was zu hohen Gaskosten für einen API Abruf führt. 
+2.	Als Alternative stellt sich der Aufruf der API mit den einzelnen, bereits verwendbaren Rückgabewerten dar. Allerdings würde das zu einer Vielzahl an Aufrufen führen was sich als Problem darstellt, da Random.org die Anzahl an Anfragen limitiert (1000 Anfragen pro Tag,  10 Anfragen pro Sekunde). 
+
+
