@@ -3,13 +3,13 @@ Für Testzwecke wurd dieses Projekt als Image übergebe
 Dieses Image ist ausführbar in einer Sanbox wie bspw. [Virtualbox](https://www.virtualbox.org/). Diese [Anleitung](https://www.youtube.com/watch?v=sB_5fqiysi4) beschreibt alle Schritte, die zur Konfiguration und Installation des Images und starten der Sandbox notwendig sind.
 
 ## Konfiguration: 
-* Name: Fractals on Blockchain
-* Type: Microsoft Windows 
-* Version: Windows 10(64-bit)
-* Memory Size: 1024 MB
+* Name: project_collectibles
+* Type: Linux x64
+* Version: Ubuntu 16.04
+* Memory Size: 2048 MB
 * Harddisk file type: VDI
 * Storage on physical hard disk: Dynamically allocated
-* File location size: 3 GB 
+* File location size: 8,5 GB 
  
 ## Zugangsdaten
 
