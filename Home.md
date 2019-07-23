@@ -25,7 +25,6 @@ Dieses Wiki dient zur Dokumentation des Projekts im 6. Semester, zu dem Thema "_
     * [Rarität](https://github.com/karateditti/projekt-collectibles/wiki/Rarität)
     * [Zufallszahl](https://github.com/karateditti/projekt-collectibles/wiki/Zufallszahl)
     * [Kombination](https://github.com/karateditti/projekt-collectibles/wiki/Kombination)
-* [Testing](https://github.com/karateditti/projekt-collectibles/wiki/Testing)
 * [Ideensammlung](https://github.com/karateditti/projekt-collectibles/wiki/Ideensammlung)
 * [Bugs/Problemstellungen](https://github.com/karateditti/projekt-collectibles/wiki/Bugs-Problemstellungen)
 * [Sonstige Quellen](https://github.com/karateditti/projekt-collectibles/wiki/sonstige-quellen)
