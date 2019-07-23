@@ -1,8 +1,8 @@
 <img src="https://github.com/karateditti/projekt-collectibles/blob/master/imgWiki/Components_structure.jpg" alt="Components_structure"  align="right"> 
 
-| Name | Beschreibung 
+| Name | Beschreibung (Smart Contract Methode)
 | ------------- | ------------- |
-|FractalBalance||
+|FractalBalance|Abruf des Ether Kontostandes (`balanceOf`) |
 |FractalDetailView||
 |ShowBalance||
 |FractalsOfUser||
