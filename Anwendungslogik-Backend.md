@@ -8,9 +8,11 @@ Das Backend setzt sich aus mehreren Smart Contracts zusammen die unterschiedlich
 |Interaktion|Methoden für die Interaktion zwischen Benutzern (z.B. zur Kombination freigeben). |
 |Generierung|Funktionalitäten zur Kombination von zwei Fraktalen, um hieraus ein neues Fraktal zu erzeugen.|
 |Eigentumsdefinition|Zuordnung von Fraktalen und Nutzern.  |
+|ERC721 (Interface)|Stellt Hauptmethoden des ERC721 zur Verfügung (bspw. balanceOf). Diese können dann genutzt oder in Eigentumsdefinition neu definiert werden.|
 |Erscheinungsform|Beschreibt die Erscheinungsform eines Fraktals. |
 |Hilfsmethoden|Beinhaltet Hilfsmethoden wie bspw. Methoden zum Zerteilen von Strings.|
 |RandomNumber|Ermöglicht die Nutzung eines Oracles zur Generierung einer Zufallszahl, mittels der Random.org API (Beschrieben in [Zufallszahl]( https://github.com/karateditti/projekt-collectibles/wiki/Zufallszahl)).|
+|OraclizeAPI (Interface)|API für das Ansprechen von Random.org ([Zufallszahl]( https://github.com/karateditti/projekt-collectibles/wiki/Zufallszahl)). |
 |Zugangsbeschränkung|Beschränkung von Funktionalitäten auf ausgewählte Accounts (Verwaltende Einheit).|
 
 Das [Frontend](https://github.com/karateditti/projekt-collectibles/wiki/Anwendungslogik-Frontend) wird in einem anderen Kapitel genauer behandelt.
