@@ -1,6 +1,6 @@
 Für Testzwecke wurd dieses Projekt als Image übergebe
   
-Dieses Image ist ausführbar in einer Sanbox wie bspw. [Virtualbox](https://www.virtualbox.org/). Diese [Anleitung](https://www.youtube.com/watch?v=sB_5fqiysi4) beschreibt alle Schritte, die zur Konfiguration und Installation des Images und starten der Sandbox notwendig sind.
+Dieses Image ist ausführbar in einer Sanbox wie bspw. [Virtualbox](https://www.virtualbox.org/). Diese [Anleitung](#) beschreibt alle Schritte, die zur Konfiguration und Installation des Images und starten der Sandbox notwendig sind.
 
 ## Konfiguration: 
 * Name: project_collectibles
