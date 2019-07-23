@@ -5,12 +5,12 @@ Das Backend setzt sich aus mehreren Smart Contracts zusammen die unterschiedlich
 | Name | Beschreibung |
 | ------------- | ------------- |
 |FullContract|Dient als Schnittstelle für das Frontend. Während dem Entwicklungsprozess konnten hierdurch flexibel Smart Contracts hinzugefügt und entfernt werden.|
-|Hilfsmethoden|Beinhaltet Hilfsmethoden wie bspw. Methoden zum Zerteilen von Strings.|
-|RandomNumber|Ermöglicht die Nutzung eines Oracles zur Generierung einer Zufallszahl, mittels der Random.org API (Beschrieben in [Zufallszahl]( https://github.com/karateditti/projekt-collectibles/wiki/Zufallszahl)).|
+|Interaktion|Methoden für die Interaktion zwischen Benutzern (z.B. zur Kombination freigeben). |
+|Generierung|Funktionalitäten zur Kombination von zwei Fraktalen, um hieraus ein neues Fraktal zu erzeugen.|
 |Eigentumsdefinition|Zuordnung von Fraktalen und Nutzern.  |
 |Erscheinungsform|Beschreibt die Erscheinungsform eines Fraktals. |
-|Generierung|Funktionalitäten zur Kombination von zwei Fraktalen, um hieraus ein neues Fraktal zu erzeugen.|
-|Interaktion|Methoden für die Interaktion zwischen Benutzern (z.B. zur Kombination freigeben). |
+|Hilfsmethoden|Beinhaltet Hilfsmethoden wie bspw. Methoden zum Zerteilen von Strings.|
+|RandomNumber|Ermöglicht die Nutzung eines Oracles zur Generierung einer Zufallszahl, mittels der Random.org API (Beschrieben in [Zufallszahl]( https://github.com/karateditti/projekt-collectibles/wiki/Zufallszahl)).|
 |Zugangsbeschränkung|Beschränkung von Funktionalitäten auf ausgewählte Accounts (Verwaltende Einheit).|
 
 Das [Frontend](https://github.com/karateditti/projekt-collectibles/wiki/Anwendungslogik-Frontend) wird in einem anderen Kapitel genauer behandelt.
