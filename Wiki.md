@@ -37,6 +37,3 @@ Dieses Wiki dient zur Dokumentation des Projekts im 6. Semester, zu dem Thema "_
 
 
 Zeitraum Projekt: 13.05.19 - 16.07.19  
-Trello: https://trello.com/b/s8NCglqJ/projekt
-
-Alte 
