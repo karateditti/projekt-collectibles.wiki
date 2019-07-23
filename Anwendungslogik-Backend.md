@@ -21,8 +21,8 @@ Das [Frontend](https://github.com/karateditti/projekt-collectibles/wiki/Anwendun
 
 Als **Bridge** erlaub MetaMask, Dapps in herkömmlichen Browsern zu nutzen ohne dass eine "full node" betrieben werden muss. 
 
-Als **Wallet** (in Programmform) hat MetaMask die Aufgabe (public und/oder private) Keys zu verwalten. Zusätzlich dient MetaMask zur Signierung (Bestätigung) einzelner Transaktionen.
-Das Tatsächliche Guthaben eines Keys wird nicht auf der Wallet gespeichert sonder ergibt sich dur die auf der Blockchain abgespeicherten Transaktionen.  
+Als **Wallet** (in Programmform) hat MetaMask die Aufgabe (public und/oder private) Keys zu verwalten. Zusätzlich dient MetaMask der Signierung (Bestätigung) einzelner Transaktionen.
+Das tatsächliche Guthaben eines Keys wird nicht auf der Wallet gespeichert sonder ergibt sich dur die auf der Blockchain abgespeicherten Transaktionen.  
 
 <p align="right">
 <a href="https://github.com/karateditti/projekt-collectibles/wiki/Anwendungslogik-Frontend">Nächste Seite</a>
